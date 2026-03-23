@@ -1,70 +1,64 @@
-# Getting Started with Create React App
+# TP6 — React : Découverte des Hooks Avancés et des Hooks Personnalisés
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+---
 
-## Available Scripts
+## Objectifs
 
-In the project directory, you can run:
+- Utiliser useReducer pour gerer un etat complexe
+- Manipuler le DOM avec useRef
+- Creer un Hook personnalise
+- Gerer des effets avec nettoyage useEffect
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Installation
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npm install
+npm start
+```
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Structure
 
-### `npm run build`
+<img width="459" height="729" alt="image" src="https://github.com/user-attachments/assets/9fcfbb01-5787-4c9c-b830-ef4830f5fbc9" />
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Composants
 
-### `npm run eject`
+### Compteur avec useReducer
+Gere un compteur avec trois actions : incrementer, decrementer et reset. Affiche un historique de toutes les actions effectuees.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### FocusInput avec useRef
+Utilise useRef pour pointer vers un champ input et lui donner le focus au clic. Inclut un bouton Effacer et affiche le texte tape en temps reel.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### CompteurRendu
+Utilise useRef pour compter le nombre de rendus du composant sans declencher de re-rendu supplementaire. Chaque frappe au clavier incremente le compteur.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### useFetch (Hook personnalise)
+Hook personnalise qui recupere des donnees depuis une API externe. Gere les etats de chargement, d'erreur et mesure le temps de chargement.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### ListeArticles
+Utilise le hook useFetch pour afficher des articles depuis jsonplaceholder. Permet de choisir 5, 10 ou 20 articles avec des boutons.
 
-## Learn More
+### Timer avec nettoyage
+Chronometre avec boutons Pause et Reset. Affiche aussi la date et l'heure en temps reel. Utilise clearInterval pour eviter les fuites memoire.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Captures d'ecran
 
-### Code Splitting
+### Compteur useReducer avec historique
+<img width="433" height="317" alt="tp6-1" src="https://github.com/user-attachments/assets/249d308d-58e2-4dd0-b2c1-e286a03960e9" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+### Focus useRef et Compteur de rendus
+<img width="407" height="291" alt="tp6-2" src="https://github.com/user-attachments/assets/343669c5-3c57-42ef-8b99-82f0c09d5311" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Liste articles et Timer
+<img width="458" height="451" alt="tp6-3" src="https://github.com/user-attachments/assets/34a612e6-28ae-44e1-ae28-c42dd9d2ab47" />
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
